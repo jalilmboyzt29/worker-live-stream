@@ -14,7 +14,13 @@ export class LiveRoom {
     // Endpoint dari lokal kamu
     if (url.pathname === '/push' && request.method === 'POST') {
       const body = await request.json();
-      this.status = { active: true, publicWsUrl: body.publicWsUrl, ts: Date.now() };
+
+      this.status = {
+       active: body.active !== undefined ? body.active : true,
+       publicWsUrl: body.publicWsUrl,
+       ts: Date.now()
+      };
+
       await this.state.storage.put('status', this.status);
       this.broadcast(JSON.stringify(this.status));
       return Response.json({ success: true });
