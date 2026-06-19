@@ -1,0 +1,10 @@
+{
+  "name": "live-ws-worker",
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^3.78.0"
+  },
+  "scripts": {
+    "deploy": "wrangler deploy"
+  }
+}
