@@ -1,4 +1,4 @@
-name = "live-ws-worker"
+name = "worker-live-stream"
 main = "src/worker.js"
 compatibility_date = "2024-09-04"
 
@@ -8,4 +8,4 @@ class_name = "LiveRoom"
 
 [[migrations]]
 tag = "v1"
-new_classes = ["LiveRoom"]
+new_sqlite_classes = ["LiveRoom"]
